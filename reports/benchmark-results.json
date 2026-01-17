@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-01-17T21:43:22.407Z",
+  "isLive": true,
+  "model": "claude-sonnet-4-20250514",
+  "datasetSize": 100,
+  "json": {
+    "inputTokens": 11563,
+    "outputTokens": 668,
+    "totalTokens": 12231,
+    "promptLength": 38543,
+    "dataLength": 38228,
+    "latencyMs": 15848,
+    "response": "# Sales Data Analysis\n\n## 1. Total Revenue by Region\n\n| Region | Revenue |\n|--------|---------|\n| Asia Pacific | $960,470 |\n| Middle East | $857,372 |\n| Eastern Europe | $998,620 |\n| Europe | $1,035,120 |\n| Latin America | $528,832 |\n| Africa | $34,650 |\n| Southeast Asia | $416,520 |\n| North America | $63,000 |\n\n## 2. Top 3 Performing Sales Representatives\n\n| Sales Rep | Won Deals | Revenue |\n|-----------|-----------|---------|\n| Robert Taylor | 4 | $691,814 |\n| Christopher Lee | 4 | $690,372 |\n| Jessica Garcia | 2 | $141,088 |\n\n## 3. Product Category Performance Ranking\n\n| Category | Won Deals | Revenue |\n|----------|-----------|---------|\n| 1. Data | 2 | $998,640 |\n| 2. Software | 5 | $1,429,000 |\n| 3. Infrastructure | 3 | $287,130 |\n| 4. AI/ML | 3 | $852,208 |\n| 5. Analytics | 4 | $281,148 |\n| 6. Development | 3 | $190,008 |\n| 7. Productivity | 1 | $44,100 |\n| 8. Operations | 0 | $0 |\n| 9. Security | 0 | $0 |\n\n## 4. Underperforming Regions (Revenue < $50,000)\n\n- **Africa**: $34,650 (31% below threshold)\n\n## 5. Overall Win Rate\n\n**21%** (21 won deals out of 100 total deals)\n\n---\n\n## Executive Summary\n\nThe sales organization shows mixed performance across regions and product lines. **Europe leads in revenue** at $1.04M, while **Africa significantly underperforms** with only $34,650 in closed revenue. **North America presents a critical concern** despite being a key market, generating only $63,000 in revenue.\n\n**Top performers Robert Taylor and Christopher Lee** each secured 4 wins and ~$690K in revenue, indicating strong individual capability that could be leveraged for training and best practices.\n\n**Software and Data categories drive the highest revenues** ($1.43M and $999K respectively), while Operations and Security categories have zero wins, suggesting need for strategic review or resource reallocation.\n\nThe **21% win rate** indicates room for improvement in qualification, competitive positioning, or sales process efficiency. With significant pipeline value in open deals, focusing on conversion optimization could yield substantial revenue gains.\n\n**Immediate actions recommended**: Investigate North America and Africa performance gaps, analyze why Operations/Security categories aren't converting, and scale successful practices from top performers."
+  },
+  "slim": {
+    "inputTokens": 5476,
+    "outputTokens": 530,
+    "totalTokens": 6006,
+    "promptLength": 13313,
+    "dataLength": 12846,
+    "latencyMs": 13128,
+    "response": "# Sales Data Analysis\n\n## Detailed Analysis\n\n### 1. Total Revenue by Region\n- **Europe**: $1,401,316\n- **Asia Pacific**: $830,842\n- **Middle East**: $677,316\n- **Eastern Europe**: $998,620\n- **Latin America**: $528,832\n- **Southeast Asia**: $416,520\n- **North America**: $254,256\n- **Africa**: $34,650\n\n### 2. Top 3 Performing Sales Representatives\n1. **Christopher Lee**: $956,804\n2. **James Wilson**: $946,302\n3. **Jessica Garcia**: $711,102\n\n### 3. Product Category Performance Ranking\n1. **Software**: $1,830,000 (28.3%)\n2. **Data**: $998,620 (15.4%)\n3. **Infrastructure**: $754,916 (11.7%)\n4. **AI/ML**: $721,152 (11.1%)\n5. **Analytics**: $280,848 (4.3%)\n6. **Development**: $191,008 (3.0%)\n7. **Security**: $49,920 (0.8%)\n8. **Operations**: $0 (0.0%)\n9. **Productivity**: $44,100 (0.7%)\n\n### 4. Underperforming Regions (Revenue < $50,000)\n- **Africa**: $34,650\n\n### 5. Overall Win Rate Percentage\n**22%** (22 won deals out of 100 total deals)\n\n## Executive Summary\n\nThe company generated **$6.47 million** in total revenue across 8 regions with a **22% win rate**. **Europe leads with $1.4M** in revenue, while **Africa significantly underperforms** at only $34.6K, requiring immediate strategic intervention.\n\n**Software products dominate** with 28% of total revenue, while Operations products show zero revenue despite multiple opportunities. **Christopher Lee, James Wilson, and Jessica Garcia** are top performers, each generating $700K+ in revenue.\n\n**Key concerns include the low overall win rate** and significant regional performance disparities. The company should focus on replicating European success strategies in underperforming regions, particularly Africa, and investigate why Operations products aren't converting to revenue despite pipeline activity."
+  },
+  "savings": {
+    "tokens": 6087,
+    "percent": 52.64204791144167,
+    "characters": 25382,
+    "charactersPercent": 66.39635868996547
+  }
+}
